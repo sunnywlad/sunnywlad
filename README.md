@@ -1,4 +1,4 @@
-# Wladimir Blaise, Product Engineer
+# Product Engineer
 
 I take a product from research to a tested, deployed app, across web, AI and blockchain. I direct coding agents: I frame their work, make the calls and check the result.
 
