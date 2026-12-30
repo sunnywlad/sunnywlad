@@ -1,6 +1,6 @@
 # Product Engineer
 
-I take a product from research to a tested, deployed app, across web, AI and blockchain. I direct coding agents: I frame their work, make the calls and check the result.
+I take a product from research to a tested, deployed app, across web, AI and blockchain. I build apps end to end, from the smart contracts or the backend to the interface, and AI agent workflows.
 
 ## Projects you can try
 
@@ -31,4 +31,4 @@ I take a product from research to a tested, deployed app, across web, AI and blo
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/wladimir-blaise-010wb101) · wld@netc.fr
+wld@netc.fr
