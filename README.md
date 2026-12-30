@@ -5,15 +5,15 @@ I take a product from research to a tested, deployed app, across web, AI and blo
 ## Projects you can try
 
 - **[Merion](https://github.com/sunnywlad/Merion)** ([demo](https://meriondefi.vercel.app/swap)), a bitcoin exchange where the right to set the fees is auctioned. On the Base Sepolia test network, 492 tests
-- **[VETO](https://github.com/sunnywlad/VETO)**, checks on payments ordered by AI agents. Team lead, 3rd of 16 in the fintech track at the Secure Horizons hackathon. 336 Foundry tests
 - **[the-voting-dapp](https://github.com/sunnywlad/the-voting-dapp)** ([demo](https://the-voting-dapp.vercel.app)), where anyone can create their own ballot on the Sepolia test network
 - **[ai-tools](https://github.com/sunnywlad/ai-tools)**, small tools for working with Claude every day
 - **[agent-guardrails](https://github.com/sunnywlad/agent-guardrails)**, six command-line tools that keep coding agents in check: rules read before any edit, test results tied to a commit, short test reports
 - **[codex-bridge](https://github.com/sunnywlad/codex-bridge)**, which lets Claude Code and Codex sessions talk to each other. Enriched version of codex-claude-bridge by abhishekgahlot2
 - **[MiniVox](https://github.com/sunnywlad/minivox)**, voice dictation for small office computers, with no GPU and no cloud, in fast streaming. Fork of WhisperWriter by savbell
 
-## Team project, code to read
+## Team projects, code to read
 
+- **[VETO](https://github.com/sunnywlad/VETO)**, checks on payments ordered by AI agents. Team lead, 3rd of 16 in the fintech track at the Secure Horizons hackathon. 336 Foundry tests
 - **[Conversights](https://github.com/sunnywlad/Conversights)**, YouTube comments turned into a dashboard for product teams. Lead developer in a team of four
 
 ## Private projects, walkthrough on request
