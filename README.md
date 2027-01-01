@@ -9,7 +9,7 @@ I take a product from research to a tested, deployed app, across web, AI and blo
 - **[ai-tools](https://github.com/sunnywlad/ai-tools)**, small tools for working with Claude every day
 - **[agent-guardrails](https://github.com/sunnywlad/agent-guardrails)**, six command-line tools that keep coding agents in check: rules read before any edit, test results tied to a commit, short test reports
 - **[codex-bridge](https://github.com/sunnywlad/codex-bridge)**, which lets Claude Code and Codex sessions talk to each other. Enriched version of codex-claude-bridge by abhishekgahlot2
-- **[MiniVox](https://github.com/sunnywlad/minivox)**, voice dictation for small office computers, with no GPU and no cloud, in fast streaming. Fork of WhisperWriter by savbell
+- **[MiniVox](https://github.com/sunnywlad/minivox)**, voice dictation for small office computers on Windows and Linux, with no GPU and no cloud, in fast streaming. Fork of WhisperWriter by savbell
 
 ## Team projects, code to read
 
